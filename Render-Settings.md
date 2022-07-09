@@ -1,0 +1,1 @@
+The Render Settings menu controls various aspects of the application's viewport rendering.
