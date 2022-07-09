@@ -1,0 +1,3 @@
+The Nutexb Editor is for viewing the data stored in .nutexb files like def_001_col.nutexb. The .nutexb file stores image texture data and is very similar to DDS files. Nutexb files use a specialized memory layout optimized for the Nintendo Switch, so they can't be edited or viewed in external applications without first converting to a format like DDS or TIFF. 
+
+SSBH Editor currently only views Nutexb files at this time. For editing, use a program like [Switch Toolbox](https://github.com/KillzXGaming/Switch-Toolbox) or [nutexb_cli](https://github.com/jam1garner/nutexb) (requires compiling).
