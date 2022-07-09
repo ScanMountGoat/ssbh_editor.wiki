@@ -1,4 +1,3 @@
-# Modl Editor
 The modl editor edits the data stored in .numdlb files like model.numdlb. The model.numdlb assigns materials from the model.numatb to meshes in the model.numshb. It's important to assign a material to every mesh since meshes without a properly assigned material will render as invisible in SSBH Editor and in game. The numdlb files also assign other files to the model, but these values usually don't need to be edited.
 
 ## Editing
