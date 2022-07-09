@@ -1,0 +1,1 @@
+The modl editor edits the data stored in .numdlb files like model.numdlb. 
