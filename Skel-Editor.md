@@ -1,0 +1,1 @@
+The Skel Editor edits .nusktb files like model.nusktb. The model.nusktb contains the models bones. SSBH Editor allows editing additional data associated with each bone for editing custom skeletons. Editing the model.nusktb is generally not recommended since it can lead to animation issues in game and cause desyncs online.
