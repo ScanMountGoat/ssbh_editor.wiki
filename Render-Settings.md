@@ -19,4 +19,8 @@ This section gives a non-exhaustive list of what textures and parameters contrib
 The "Enable Vertex Color" option controls whether color set attributes are applied like colorSet1 or colorSet5. Unchecking color channels for the Nor and Prm maps will replace the texture color channels with a default value. This essentially disables that channel and can be helpful for figuring out which textures are causing unwanted shading artifacts.
 
 ## Skeleton
-Checking "Draw Bones" will show the bones and joints for each of the nusktb files in the viewport. Bones will move based on animations currently playing. Most bones will render in a gray color. Purple bones are bones that have helper bone constraints applied from the nuhlpb file. Checking "Draw Bone Names" will render the name next to each bone.
+Checking "Draw Bones" will show the bones and joints for each of the nusktb files in the viewport. Bones will move based on animations currently playing. Most bones will render in a gray color. Purple bones are bones that have helper bone constraints applied from the model.nuhlpb file. A joint is drawn from each parent bone pointing to its child. Note that joints are drawn based purely on the bone's animated position. For seeing a bone's orientation, also enable "Draw Bone Axes". 
+
+Checking "Draw Bone Names" will render the name next to each bone. This can have a noticeable performance impact, so only enable this option when needed.
+
+The "Draw Bone Axes" option displays the accumulated world orientation of each bone. This is the final rotation of each bone after inheriting all the rotation of its parents along the bone chain. The red, green, and blue lines represent the transformed XYZ axes. This can aid in debugging bone orientation issues from incorrectly configured animations or helper bones.
