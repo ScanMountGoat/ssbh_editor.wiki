@@ -3,7 +3,7 @@ Welcome to the ssbh_editor wiki! This page gives a brief overview of the usage o
 ## Main Menu
 ### File
 #### Open Folder (Ctrl+O)
-Open a model folder containing supported files like meshes, textures, and animations. This replaces all the existing files loaded in the editor and viewport. This is similar to clicking File > Clear Workspace and then File > Add Folder to Workspace. Folders are loaded recursively, so opening `/root/stage/battlefield/normal" will open all folders for the Battlefield stage. For adding a single model or animation folder without clearing any existing files, use File > Add Folder to Workspace.
+Open a model folder containing supported files like meshes, textures, and animations. This replaces all the existing files loaded in the editor and viewport. This is similar to clicking File > Clear Workspace and then File > Add Folder to Workspace. Folders are loaded recursively, so opening `/root/stage/battlefield/normal` will open all folders for the Battlefield stage. For adding a single model or animation folder without clearing any existing files, use File > Add Folder to Workspace.
 
 #### Add Folder to Workspace (Ctrl+Shift+O)
 Adds a single folder to the workspace. This is useful for adding animations, which are typically stored in a separate folder from the model files.
