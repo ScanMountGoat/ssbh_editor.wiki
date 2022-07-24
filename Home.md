@@ -17,6 +17,17 @@ Clears all loaded files in the files list and viewport.
 ### Menu
 This menu contains various settings menu related to the application itself like Render Settings.
 
+#### [Render Settings](https://github.com/ScanMountGoat/ssbh_editor/wiki/Render-Settings)
+
+#### Camera Settings
+Edits settings for the viewport camera such as position and rotation.
+
+#### Material Presets
+Opens the material preset editor. The preset editor has identical editing capabilities to the Matl Editor but edits the shared application presets file. Save any changes to disk with File > Save.
+
+#### Preferences
+Edits application preferences such as the color theme.
+
 ### Meshes
 The meshes menu contain a button for hiding expression meshes.
 
