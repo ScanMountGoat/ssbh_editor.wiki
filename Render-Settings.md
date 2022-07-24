@@ -14,6 +14,7 @@ This section gives a non-exhaustive list of what textures and parameters contrib
 - Enable Bloom
 
 ## Lighting
+Uncheck "Enable Shadows" to see a more uniform view of the model's brightness and improve viewport performance on weaker GPU hardware.
 
 ## Materials
 The "Enable Vertex Color" option controls whether color set attributes are applied like colorSet1 or colorSet5. Unchecking color channels for the Nor and Prm maps will replace the texture color channels with a default value. This essentially disables that channel and can be helpful for figuring out which textures are causing unwanted shading artifacts.
