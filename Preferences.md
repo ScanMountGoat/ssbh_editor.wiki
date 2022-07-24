@@ -1,0 +1,1 @@
+Edits application preferences like the current color theme.
