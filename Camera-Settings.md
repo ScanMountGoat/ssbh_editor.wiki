@@ -1,0 +1,1 @@
+The camera settings menu controls the transformations of the viewport camera. Currently only position and rotation are editable. More options will be added in a future release.
