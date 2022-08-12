@@ -1,4 +1,4 @@
 The MeshEx Editor edits the data stored in .numshexb files like model.numshexb. The model.numshexb file stores extended mesh metadata like additional bounding spheres and rendering flags. Entries in the meshex file are correspond to groups of mesh objects in the model.numshb file with the same names like "c00BodyShape".
 
 ## Editing
-The flags for each entry toggle rendering of the model for normal color rendering as well as shadow rendering. Enabling shadow rendering but disabling model rendering is used for some special effects like Bayonetta's wings. The wings aren't visible, but they still appear in her cast shadow. Enabling model rendering but disabling shadow rendering can remove unwanted shadows from glass materials like Olimar's helmet.
+The flags for each entry toggle rendering of the model for normal color rendering as well as shadow casting. Enabling shadow casting but disabling model rendering is used for some special effects like Bayonetta's wings. The wings aren't visible, but they still appear in her cast shadow. Enabling model rendering but disabling shadow casting can remove unwanted shadows from glass materials like Olimar's helmet.
