@@ -29,8 +29,7 @@ This menu contains various settings menu related to the application itself like 
 #### Material Presets
 Opens the material preset editor. The preset editor has identical editing capabilities to the Matl Editor but edits the shared application presets file. Textures are assigned automatically based on the parameter name when assigning presets, so texture assignments in the preset editor aren't important. Save any changes to disk with File > Save.
 
-#### Preferences
-Edits application preferences such as the color theme.
+#### [Preferences](https://github.com/ScanMountGoat/ssbh_editor/wiki/Preferences)
 
 ### Meshes
 The meshes menu contain a button for hiding expression meshes.
