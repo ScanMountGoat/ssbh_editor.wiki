@@ -24,8 +24,7 @@ This menu contains various settings menu related to the application itself like 
 
 #### [Render Settings](https://github.com/ScanMountGoat/ssbh_editor/wiki/Render-Settings)
 
-#### Camera Settings
-Edits settings for the viewport camera such as position and rotation.
+#### [Camera Settings](https://github.com/ScanMountGoat/ssbh_editor/wiki/Camera-Settings)
 
 #### Material Presets
 Opens the material preset editor. The preset editor has identical editing capabilities to the Matl Editor but edits the shared application presets file. Textures are assigned automatically based on the parameter name when assigning presets, so texture assignments in the preset editor aren't important. Save any changes to disk with File > Save.
