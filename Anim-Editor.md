@@ -1,3 +1,6 @@
 The Anim Editor edits the data stored in .nuanmb files like model.nuanmb or a00wait1.nuanmb. The .nuanmb files store a hierarchy of animation tracks for skeletal, visibility, and material animations.
 
 ## Editing
+The Anim Editor has two tab. The first mode is the Editor tab. The Editor tab displays the animation as a hierarchy of groups, nodes, and tracks. Each track has flags that can be edited. Note that these flags mainly apply to transform tracks and won't have any effect on other track types. Save any changes with File > Save or File > Save As.
+
+The Graph tab displays the track values stored in the animation buffers. The graph provides a way to see trends in animation values over time. Select a track value on the left menu to display it in the graph on the right. The x-axis or horizontal axis represents the current frame and the y-axis or vertical axis represents the value. Some track values like vectors or transforms are split into multiple lines. Hover over a point in the graph to see its frame and value.
