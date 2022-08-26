@@ -1,5 +1,10 @@
 The Anim Editor edits the data stored in .nuanmb files like model.nuanmb or a00wait1.nuanmb. The .nuanmb files store a hierarchy of animation tracks for skeletal, visibility, and material animations.
 
+Animations in Smash Ultimate are stored as a list of track values. Each value in the list represents a single frame of animation. Single frame animations use the same constant value for the duration of the animation. The length of the animation is the length of the longest track. For example, if the longest track has 145 values, the animation lasts for 145 frames. 
+
+## "Baked" vs "Keyed" Animations
+The game normally runs at a locked 60 fps, so each value in the track values list lasts for exactly one frame. This is often called a "baked" animation. Some situations alter the game speed like the speed setting in training mode, so each rendered frame won't correspond to a single animation frame. In this case, Smash Ultimate uses interpolation between each of the track values. This is often called "keyed" animation since each track value works like a keyframe in a program like Blender or Maya.
+
 ## Editing
 The Anim Editor has two tab. The first mode is the Editor tab. The Editor tab displays the animation as a hierarchy of groups, nodes, and tracks. Each track has flags that can be edited. Note that these flags mainly apply to transform tracks and won't have any effect on other track types. Save any changes with File > Save or File > Save As.
 
