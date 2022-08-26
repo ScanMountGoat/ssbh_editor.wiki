@@ -1,0 +1,1 @@
+The Stage Lighting window supports opening various files from a stage's render folder. The files loaded in the lighting window override the default lighting in the viewport. The current implementation only supports loading lighting nuanmb files light light00.nuanmb and reflection cube maps. Support for ambient lighting from shpcanim files will be added in a future update.
