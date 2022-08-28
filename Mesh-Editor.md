@@ -8,3 +8,6 @@ Enabling advanced settings allows for deleting meshes and editing rendering rela
 
 ### Vertex Attributes
 Clicking the button will open the Vertex Attributes editor for the mesh object. The attribute names can be changed using the drop downs. If the mesh is missing attributes required by the assigned material, a button will appear prompting to add the missing attributes. After making any changes in the Vertex Attributes window, save the numshb file in the Mesh Editor using File > Save or File > Save As.
+
+### Bone Influences
+The Bone Influences window shows the bone influences assigned to a particular mesh object and how many vertices are influenced by each bone. This window doesn't support editing at this time.
