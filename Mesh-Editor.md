@@ -5,3 +5,6 @@ The mesh editor edits additional metadata attached to mesh objects. Editing the 
 
 ### Advanced Settings
 Enabling advanced settings allows for deleting meshes and editing rendering related data such as sort bias and depth settings. Changing the sort bias to a positive or negative value can sometimes resolve sorting issues with transparent meshes. Disabling depth testing or depth writes is only needed for some models with multiple layers like Game & Watch or the fairy bottle item. The sub index differentiates mesh objects with the same name and should only be edited if multiple meshes with the same name share a sub index.
+
+### Vertex Attributes
+Clicking the button will open the Vertex Attributes editor for the mesh object. The attribute names can be changed using the drop downs. If the mesh is missing attributes required by the assigned material, a button will appear prompting to add the missing attributes. After making any changes in the Vertex Attributes window, save the numshb file in the Mesh Editor using File > Save or File > Save As.
