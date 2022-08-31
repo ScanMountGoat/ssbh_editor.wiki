@@ -1,7 +1,7 @@
 The Matl Editor edits the data stored in .numatb files like model.numatb. The model.numatb contains materials that assign textures and control other visual parameters of a mesh. Additional .numatb files can also be edited like metamon_model.numatb, but these files can usually be left as is.
 
 ## Editing
-The numatb file is split into multiple material entries. Each entry is identified by its material label, which can be edited by clicking the "Rename" button. The material labels should match up with entries in the model.numdlb in the Modl Editor. The editor is broken down into different sections.
+The numatb file is split into multiple material entries. Each entry is identified by its material label, which can be edited by clicking the "Rename" button. The material labels should match up with entries in the model.numdlb in the Modl Editor. The editor is broken down into different sections. For a brief description of what each parameter does, see [material parameters](https://github.com/ScanMountGoat/Smush-Material-Research/blob/master/Material%20Parameters.md).
 
 ### Advanced Settings
 Checking advanced settings allows for deleting material entries and shows additional material information. Additional parameters like RasterizerState0 and samplers are editable in the material editor. These parameters rarely need to be changed from their default values but are important for some models. The shader section displays additional information about the shader program such as what vertex attributes it expects and whether the shader enables alpha testing. Texture paths can be entered manually rather than selecting one of the loaded nutexb files or known default textures.
