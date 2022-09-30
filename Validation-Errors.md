@@ -35,7 +35,7 @@ A model.adjb file is required for RENORMAL materials to render properly. This ca
 
 ## Modl Errors (model.numdlb)
 **"Modl entry assigns to mesh {mesh} not found in the model.numshb. Ensure the name and subindex are correct."**  
-The mesh can't be found in the model.numshb. This usually means the mesh object in the model.numshb was deleted. Fix the assignment by selecting the appropriate mesh in the Modl Editor or delete the modl entry if the mesh is no longer needed.
+The mesh can't be found in the model.numshb. This will cause the mesh to be invisible in game if it has no proper modl entry. This usually means the mesh object in the model.numshb was deleted. Fix the assignment by selecting the appropriate mesh in the Modl Editor or delete the modl entry if the mesh is no longer needed.
 
 **"Modl entry assigns a material {material_label} not found in the model.numatb."**  
 The material can't be found in the model.numatb. This will cause the mesh to be invisible in game. This can happen if the material was renamed or deleted. Fix the assignment by selecting the material again in the Modl Editor.
