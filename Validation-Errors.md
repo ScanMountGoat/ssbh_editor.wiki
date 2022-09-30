@@ -18,17 +18,25 @@ See the Nutexb Errors for details.
 **"Texture {nutexb} for material {material_label} has dimensions {actual}, but {param} requires {expected}."**  
 Assigning a cube map to a 2D texture like Texture0 or a 2D texture to a cube map like Texture7 will not work. Fix the texture assignment for the effected material in the Matl Editor.
 
-**"Texture {nutexb} assigned to {param} for material {material_label} is missing."**  
-A texture file assigned to a material cannot be found in the folder or is not a valid default texture name. Make sure the texture name is spelled correctly in the Matl Editor. Include the nutexb files in the model folder when using SSBH Editor for best results.
+**"Textures {textures} assigned for material {material_label} are missing."**  
+One or more texture files assigned to a material cannot be found in the folder or are not a valid default texture name. Make sure the texture names are spelled correctly in the Matl Editor. Include the nutexb files in the model folder when using SSBH Editor for best results.
 
 **"Mesh {mesh_name} has the RENORMAL material {material_label} but no corresponding entry in the model.adjb."**  
 See the Adj Errors for details.
+
+**"Samplers {samplers} for material {material_label} will clamp UV coordinates for mesh {mesh_name:?}. Use wrap mode Repeat if the texture should tile."**  
+Meshes with UVs outside the first quadrant might not render textures as intended if the wrap modes are set to ClampToEdge or ClampToBorder. This causes UV coordinate values to be clamped to 0.0 to 1.0. Use a wrap mode like Repeat to make the texture tile properly. Examples where tiling is required include translating half of the UVs by 1.0 to ensure proper bakes for mirrored UVs or stage meshes with repeating textures like bricks or grass. 
 
 ## Mesh Errors (model.numshb)
 **"Material {material_label} is a RENORMAL material, but the model.adjb file is missing."**  
 A model.adjb file is required for RENORMAL materials to render properly. This can be fixed by removing the "RENORMAL_" prefix from the material label in the Matl Editor. Including a model.adjb file can reduce shading artifacts for models with extreme deformations but isn't beneficial for most models. 
 
 ## Modl Errors (model.numdlb)
+**"Modl entry assigns to mesh {mesh} not found in the model.numshb. Ensure the name and subindex are correct."**  
+The mesh can't be found in the model.numshb. This usually means the mesh object in the model.numshb was deleted. Fix the assignment by selecting the appropriate mesh in the Modl Editor or delete the modl entry if the mesh is no longer needed.
+
+**"Modl entry assigns a material {material_label} not found in the model.numatb."**  
+The material can't be found in the model.numatb. This will cause the mesh to be invisible in game. This can happen if the material was renamed or deleted. Fix the assignment by selecting the material again in the Modl Editor.
 
 ## Nutexb Errors
 **"Texture {nutexb} has format {format}, but {param} expects/does not expect an sRGB format.**  
