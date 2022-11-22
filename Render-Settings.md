@@ -3,6 +3,51 @@ The Render Settings menu controls various aspects of the application's viewport 
 ## Debug Shading
 The debug shading section controls what textures or attributes are displayed in the viewport. The Debug Modes are split into multiple sections. Modes in the shading section are calculated during rendering like albedo color or bitangents. The other sections render values from textures or vertex attributes without any modifications. Note that missing textures default to white, and missing vertex attributes default to black in the viewport. Some debug modes have additional settings such as isolating a specific set of color channels.
 
+### Shading Modes
+#### Shading
+Shaded  
+Basic  
+Normals  
+Bitangents  
+Albedo  
+
+#### Vertex Attributes
+Position0  
+Normal0  
+Tangent0  
+Map1  
+Bake1  
+UvSet  
+UvSet1  
+UvSet2  
+
+#### Vertex Color
+ColorSet1  
+ColorSet2  
+ColorSet3  
+ColorSet4  
+ColorSet5  
+ColorSet6  
+ColorSet7  
+
+#### Textures
+Texture0  
+Texture1  
+Texture2  
+Texture3  
+Texture4  
+Texture5  
+Texture6  
+Texture7  
+Texture8  
+Texture9  
+Texture10  
+Texture11  
+Texture12  
+Texture13  
+Texture14  
+Texture16  
+
 ## Render Passes
 The render passes section controls which contributions are rendered such as diffuse or specular. This is helpful for figuring out what gives a model its color. If a model has excessive bloom, uncheck "Enable Bloom" to verify that bloom is actually contributing to the brightness. With "Enable Bloom" checked, uncheck one render pass at a time until the bloom reduces to an acceptable level. This is usually caused by the diffuse or specular passes.
 
