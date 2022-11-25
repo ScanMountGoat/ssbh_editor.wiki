@@ -10,6 +10,7 @@ Basic
 Normals  
 Bitangents  
 Albedo  
+**ShaderComplexity** - An estimate of the rendering cost of a material using a heatmap with warmer colors being more expensive to render than cooler coolers. This uses a simple heuristic, so the relative difference in cost between two materials may not be accurate. The intent of this debug mode is to identify potentially resource intensive areas. Most of the screen should use simpler materials with shader complexity colors like blue or purple for best performance in game.
 
 #### Vertex Attributes
 Position0  
