@@ -10,7 +10,7 @@ Basic
 Normals  
 Bitangents  
 Albedo  
-**ShaderComplexity** - An estimate of the rendering cost of a material using a heatmap with warmer colors being more expensive to render than cooler coolers. This uses a simple heuristic, so the relative difference in cost between two materials may not be accurate. The intent of this debug mode is to identify potentially resource intensive areas. Most of the screen should use simpler materials with shader complexity colors like blue or purple for best performance in game.
+**ShaderComplexity** - An estimate of the rendering cost of a material using a heatmap with warmer colors being more expensive to render than cooler coolers. This uses a simple heuristic, so the relative difference in cost between two materials may not be accurate. Complex materials with PRM maps will typically be orange. The intent of this debug mode is to identify potentially resource intensive areas. Avoid covering larger portions of the screen with high-cost materials that render as orange or yellow on the heatmap for the best performance in game.
 
 #### Vertex Attributes
 Position0  
