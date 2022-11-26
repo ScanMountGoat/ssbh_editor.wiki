@@ -4,18 +4,20 @@ The Render Settings menu controls various aspects of the application's viewport 
 The debug shading section controls what textures or attributes are displayed in the viewport. The Debug Modes are split into multiple sections. Modes in the shading section are calculated during rendering like albedo color or bitangents. The other sections render values from textures or vertex attributes without any modifications. Note that missing textures default to white, and missing vertex attributes default to black in the viewport. Some debug modes have additional settings such as isolating a specific set of color channels.
 
 ### Shading Modes
+ssbh_editor has a number of debug shading modes to better understand how the different inputs like material parameters and textures affect the final rendered image. Some of the debug modes listed below link to corresponding pages on the Smash Ultimate Material Research website with more information.
+
 #### Shading
 Shaded  
 Basic  
 Normals  
-Bitangents  
-Albedo  
+**Bitangents** - The calculated bitangent vectors used for anisotropic highlights and normal map rendering. Bitangents point in the direction of the V coordinate of the model's UVs or texture coordinates.    
+**Albedo** - The calculated albedo or base color after applying textures and materials. This includes col maps, diffuse maps, and material parameters like CustomVector11. This does not include emissive textures or any lighting.  
 **ShaderComplexity** - An estimate of the rendering cost of a material using a heatmap with warmer colors being more expensive to render than cooler coolers. This uses a simple heuristic, so the relative difference in cost between two materials may not be accurate. Complex materials with PRM maps will typically be orange. The intent of this debug mode is to identify potentially resource intensive areas. Avoid covering larger portions of the screen with high-cost materials that render as orange or yellow on the heatmap for the best performance in game.
 
 #### Vertex Attributes
-Position0  
-Normal0  
-Tangent0  
+[**Position0**](https://scanmountgoat.github.io/Smush-Material-Research/vertex_attributes/vertex-attributes/#position0)  
+[**Normal0**](https://scanmountgoat.github.io/Smush-Material-Research/vertex_attributes/vertex-attributes/#position0)  
+[**Tangent0**](https://scanmountgoat.github.io/Smush-Material-Research/vertex_attributes/vertex-attributes/#position0)    
 Map1  
 Bake1  
 UvSet  
