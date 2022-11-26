@@ -1,1 +1,1 @@
-The camera settings menu controls the transformations of the viewport camera. Currently only position and rotation are editable. More options will be added in a future release.
+The camera settings menu controls the transformations of the viewport camera. Currently only position, rotation, and field of view (FOV) are editable. More options will be added in a future release. The values are designed to be compatible with the camera values in the stprm files.
