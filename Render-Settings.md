@@ -7,9 +7,9 @@ The debug shading section controls what textures or attributes are displayed in 
 ssbh_editor has a number of debug shading modes to better understand how the different inputs like material parameters and textures affect the final rendered image. Some of the debug modes listed below link to corresponding pages on the Smash Ultimate Material Research website with more information.
 
 #### Shading
-Shaded  
-Basic  
-Normals  
+**Shaded** - The main shading mode with all effects applied like lighting, shadows, and processing.  
+**Basic** - Similar to the Normals debug mode but with very basic lambertion diffuse lighting applied.    
+**Normals** - The normals after applying the normal maps. The calculated normals depend on the tangents, bitangents, and normal maps. Disable the nor map channels to see if issues with the normals are caused by one of these inputs.  
 **Bitangents** - The calculated bitangent vectors used for anisotropic highlights and normal map rendering. Bitangents point in the direction of the V coordinate of the model's UVs or texture coordinates.    
 **Albedo** - The calculated albedo or base color after applying textures and materials. This includes col maps, diffuse maps, and material parameters like CustomVector11. This does not include emissive textures or any lighting.  
 **ShaderComplexity** - An estimate of the rendering cost of a material using a heatmap with warmer colors being more expensive to render than cooler coolers. This uses a simple heuristic, so the relative difference in cost between two materials may not be accurate. Complex materials with PRM maps will typically be orange. The intent of this debug mode is to identify potentially resource intensive areas. Avoid covering larger portions of the screen with high-cost materials that render as orange or yellow on the heatmap for the best performance in game.
