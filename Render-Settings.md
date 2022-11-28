@@ -7,7 +7,7 @@ The debug shading section controls what textures or attributes are displayed in 
 ssbh_editor has a number of debug shading modes to better understand how the different inputs like material parameters and textures affect the final rendered image. Some of the debug modes listed below link to corresponding pages on the Smash Ultimate Material Research website with more information.
 
 #### Shading
-**Shaded** - The main shading mode with all effects applied like lighting, shadows, and processing.  
+**Shaded** - The main shading mode with all effects applied like lighting, shadows, and post processing.  
 **Basic** - Similar to the Normals debug mode but with very basic lambertion diffuse lighting applied.    
 **Normals** - The normals after applying the normal maps. The calculated normals depend on the tangents, bitangents, and normal maps. Disable the nor map channels to see if issues with the normals are caused by one of these inputs.  
 **Bitangents** - The calculated bitangent vectors used for anisotropic highlights and normal map rendering. Bitangents point in the direction of the V coordinate of the model's UVs or texture coordinates.    
