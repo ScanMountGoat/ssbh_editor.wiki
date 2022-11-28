@@ -34,22 +34,22 @@ ColorSet6
 ColorSet7  
 
 #### Textures
-Texture0  
-Texture1  
-Texture2  
-Texture3  
-Texture4  
-Texture5  
-Texture6  
-Texture7  
-Texture8  
-Texture9  
-Texture10  
-Texture11  
-Texture12  
-Texture13  
-Texture14  
-Texture16  
+[**Texture0**](https://scanmountgoat.github.io/Smush-Material-Research/textures/col/) - Col Map (Layer 1)  
+[**Texture1**](https://scanmountgoat.github.io/Smush-Material-Research/textures/col/) - Col Map (Layer 2)   
+**Texture2** - Irradiance Cube Map  
+**Texture3** - Ambient Occlusion Map  
+[**Texture4**](https://scanmountgoat.github.io/Smush-Material-Research/textures/nor/) - Nor Map    
+[**Texture5**](https://scanmountgoat.github.io/Smush-Material-Research/textures/emi/) - Emissive Map (Layer 1)    
+[**Texture6**](https://scanmountgoat.github.io/Smush-Material-Research/textures/prm/) - Prm Map  
+[**Texture7**](https://scanmountgoat.github.io/Smush-Material-Research/textures/specularcube/) - Specular Cube Map  
+[**Texture8**](https://scanmountgoat.github.io/Smush-Material-Research/textures/difcube/) - Diffuse Cube Map  
+**Texture9** - Diffuse Cube Map   
+**Texture10** - Baked Lighting Map  
+**Texture11** - Diffuse Map (layer 1)  
+**Texture12** - Diffuse Map (layer 2)  
+**Texture13** - Diffuse Map (layer 3)  
+[**Texture14**](https://scanmountgoat.github.io/Smush-Material-Research/textures/emi/) - Emissive Map (layer 2)  
+**Texture16** - Ink Normal Map  
 
 ## Render Passes
 The render passes section controls which contributions are rendered such as diffuse or specular. This is helpful for figuring out what gives a model its color. If a model has excessive bloom, uncheck "Enable Bloom" to verify that bloom is actually contributing to the brightness. With "Enable Bloom" checked, uncheck one render pass at a time until the bloom reduces to an acceptable level. This is usually caused by the diffuse or specular passes.
