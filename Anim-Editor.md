@@ -7,7 +7,7 @@ The game normally runs at a locked 60 fps and 1x speed, so each value in the tra
 
 ## Editing
 The Anim Editor has two tabs. The first mode is the Editor tab. The Editor tab displays the animation as a hierarchy of groups, nodes, and tracks. Each track has flags that can be edited. Note that these flags mainly apply to transform tracks and won't have any effect on other track types. Save any changes with File > Save or File > Save As.  
-![image](https://user-images.githubusercontent.com/23301691/193370518-940341dd-93ac-46ed-911f-e9a260db96d0.png)
+![image](https://user-images.githubusercontent.com/23301691/205201181-ca09c749-b5b3-4683-9ea9-d80c2122d49f.png)
 
 The Graph tab displays the track values stored in the animation buffers. The graph provides a way to see trends in animation values over time. Select a track value on the left menu to display it in the graph on the right. The x-axis or horizontal axis represents the current frame and the y-axis or vertical axis represents the value. The graph view assumes linear interpolation between all track values, so values at each subsequent frame are connected by a straight line. Some track values like vectors or transforms are split into multiple lines. Hover over a point in the graph to see its corresponding frame and value. 
 ![image](https://user-images.githubusercontent.com/23301691/193370561-eae366a9-935f-437f-8130-050c2cbd17cf.png)
