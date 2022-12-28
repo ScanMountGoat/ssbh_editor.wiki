@@ -3,8 +3,10 @@ The Render Settings menu controls various aspects of the application's viewport 
 ## Debug Shading
 The debug shading section controls what textures or attributes are displayed in the viewport. The Debug Modes are split into multiple sections. Modes in the shading section are calculated during rendering like albedo color or bitangents. The other sections render values from textures or vertex attributes without any modifications. Note that missing textures default to white, and missing vertex attributes default to black in the viewport. Some debug modes have additional settings such as isolating a specific set of color channels.
 
+Checking "Wireframe" will draw a white outline for the model's edges in supported shading modes. Checking "Floor Grid" will draw an infinite grid on the XZ-plane with grid lines every 10 scene units.
+
 ### Shading Modes
-ssbh_editor has a number of debug shading modes to better understand how the different inputs like material parameters and textures affect the final rendered image. Some of the debug modes listed below link to corresponding pages on the Smash Ultimate Material Research website with more information.
+SSBH Editor has a number of debug shading modes to better understand how the different inputs like material parameters and textures affect the final rendered image. Some of the debug modes listed below link to corresponding pages on the Smash Ultimate Material Research website with more information.
 
 #### Shading
 **Shaded** - The main shading mode with all effects applied like lighting, shadows, and post processing.  
