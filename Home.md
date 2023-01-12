@@ -23,6 +23,9 @@ Same as Add Folder to Workspace but selects from a list of recently opened folde
 ### Reload Workspace (Ctrl+R)
 Reloads all open folders in the workspace. If supported files were added or removed from a folder, these changes will also be reflected in the files list and viewport. Reloading a workspace is typically a fast operation, so it's easy to reload whenever files are changed externally such as in Switch Toolbox or Blender. SSBH Editor has no undo system, so reloading the workspace is an easy way to undo any unsaved changes.
 
+### Drag and Drop
+Simply find a file or folder in File Explorer, Finder, etc and drag and drop it onto the SSBH Editor application window. Dropping a file will attempt to load the containing folder. This works similarly to Add Folder to Workspace and will not clear already loaded folders.
+
 ### Clear Workspace
 Clears all loaded files in the files list and viewport.
 
