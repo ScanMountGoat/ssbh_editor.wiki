@@ -35,18 +35,26 @@ Clicking Menu > Material Presets opens the preset editor. The preset editor has 
 ## Files
 The files tab lists the currently loaded files. SSBH Editor works with model folders rather than individual files. A model folder is a folder that contains any model related files like meshes, textures, or animations. Folders that don't contain any supported files will not be loaded and will not display in the files list. Files with unsupported extensions will also not be shown for each folder.
 
+![image](https://user-images.githubusercontent.com/23301691/212764070-36d2b426-7fca-492e-804e-560202af0b3f.png)
+
 Folders can be removed from the files list by right clicking the folder and clicking "Remove". This also removes the corresponding entries in the Meshes tab. The right click menu also enables adding missing model.numshexb files or model.adjb files if the model folder requires them.
 
 ## Meshes
 The meshes tab lists the renderable mesh objects in each of the model folders that contain a model.numshb file. Click the eye icons to toggle the visibility of individual mesh objects or entire model folders in the viewport. Hovering the cursor over a mesh or folder will outline it in the viewport. The visibility icons will update to reflect the current animation being played. Animations will only override the visibility when changing the current frame on the animation bar either manually or while enabling playback.
 
+![image](https://user-images.githubusercontent.com/23301691/212763910-cf17a25b-4ccd-4948-9e06-e3e787b0bc4b.png)
+
 ## Animations
 The animations tab lists the animations assigned to each model folder. Only folders that contain model related files can have animations assigned. Folders with only nuanmb animation files will not appear in this list. Each model folder in the animations tab supports multiple animation slots. Animation slots are applied in order starting from slot 0 with later animations potentially overriding values in previous animations. Adding or removing slots will change the number of animations applied to the model. 
+
+![image](https://user-images.githubusercontent.com/23301691/212763684-0cdceb96-e8ce-459c-8006-60a38c5655f6.png)
 
 Clicking the animation drop down for a slot to select an animation from one of the loaded folders containing nuanmb files. Make sure the folders containing the animations are added first using File > Add Folder to Workspace. SSBH Editor will list the folder most likely to contain the correspnoding animation files, but animations can be assigned from any folder. Removing or toggling off all animation slots will disable any animations for the model folder and return it to its default resting state.
 
 ## Swing (Experimental)
 The Swing tab lists the swing.prc file assigned to each model folder. Similar to animations, only folders that contain model related files can have a swing.prc assigned. Click the drop down to select the folder containing the swing.prc file. The swing.prc file will be contained in the animation folder. Not all fighters have swing.prc files, so the drop down may still be empty even after adding the animation folder.
+
+![image](https://user-images.githubusercontent.com/23301691/212763755-e2d5bab3-fe40-4f27-8122-3f49a2eb7a71.png)
 
 The collisions in a swing.prc file are grouped into swing bones, params, and then collisions. Toggling the visiblity of one collision may toggle the visibility of the collision in multiple params since swing collisions can be shared between params and swing bones. Enabled swing collisions will render and animate in the viewport. Collision shape rendering is experimental and may not always work as expected. Please report any [issues](https://github.com/ScanMountGoat/ssbh_editor/issues) or suggest ways to improve the visualization experience by starting a [discussion](https://github.com/ScanMountGoat/ssbh_editor/discussions).
 
