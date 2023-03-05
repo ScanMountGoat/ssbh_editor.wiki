@@ -11,7 +11,7 @@ SSBH Editor ships with a number of preset materials. These materials can be appl
 
 ### Copy Materials by Changing Shaders
 The shader label determines what material parameters and mesh attributes are required to render a material. Copy the shader label from the source material to the clipboard and paste it on the shader label of the target material. This will likely result in the current material parameters not matching up with the new shader. Click the buttons that pop up to add any missing parameters and remove parameters that aren't used by the shader. SSBH Editor will try to fill in reasonable defaults that won't drastically change the model's appearance for the new parameters. Added textures will typically need to be assigned after changing the shader.  
-![image](https://user-images.githubusercontent.com/23301691/193370133-744a07ed-406f-4229-8438-7a84933fea41.png)  
+![image](https://user-images.githubusercontent.com/23301691/222969651-7836b0fd-548c-49bc-a1ae-1d7b7c1c0e9e.png)
 
 ### Shader Errors
 Materials and meshes need to match up with the assigned shader's requirements to avoid issues in game. If a required input is missing, the game won't be able to render the mesh. If the shader label in the material doesn't correspond to a supported shader in game, SSBH Editor will render the material with the in game red checkerboard. Copy the shader label from an existing material in game and ensure that the render pass is correct.  
