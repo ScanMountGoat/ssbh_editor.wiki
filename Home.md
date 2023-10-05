@@ -7,6 +7,9 @@ Welcome to the ssbh_editor wiki! This page gives a brief overview of the usage o
 - [Assigning Animations to a Model](#Animations)
 - [Hiding a Mesh in the Viewport](#Meshes)
 
+## Viewport Controls
+Rotate the camera with left click and drag. Pan the camera with right click and drag or by using the arrow keys. Zoom the camera in and out using the mouse scroll wheel or the scrolling gesture on devices with a trackpad.
+
 ## Loading and Clearing Files
 ### Open Folder (Ctrl+O)
 Open a model folder containing supported files like meshes, textures, and animations. This replaces all the existing files loaded in the editor and viewport. This is similar to clicking File > Clear Workspace and then File > Add Folder to Workspace. Folders are loaded recursively, so opening `/root/stage/battlefield/normal` will open all folders for the Battlefield stage. For adding a single model or animation folder without clearing any existing files, use File > Add Folder to Workspace.
