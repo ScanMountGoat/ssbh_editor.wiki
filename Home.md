@@ -62,7 +62,7 @@ The Swing tab lists the swing.prc file assigned to each model folder. Similar to
 The collisions in a swing.prc file are grouped into swing bones, params, and then collisions. Toggling the visiblity of one collision may toggle the visibility of the collision in multiple params since swing collisions can be shared between params and swing bones. Enabled swing collisions will render and animate in the viewport. Collision shape rendering is experimental and may not always work as expected. Please report any [issues](https://github.com/ScanMountGoat/ssbh_editor/issues) or suggest ways to improve the visualization experience by starting a [discussion](https://github.com/ScanMountGoat/ssbh_editor/discussions).
 
 ## Animation Bar
-The animation bar controls playback of the currently loaded model, camera, and stage lighting animations. Click the button to play or pause the animation. SSBH Editor uses interpolation to smoothly play animations at the correct speed regardless of rendering FPS. This may result in non integral frame values.Pause the animation and drag the slider or enter a value to view a specific frame of the animation.
+The animation bar controls playback of the currently loaded model, camera, and stage lighting animations. Click the button to play or pause the animation. SSBH Editor uses interpolation to smoothly play animations at the correct speed regardless of rendering FPS. This may result in non integral frame values like 45.3 instead of 45. Pause the animation and drag the slider or enter a value to view a specific frame of the animation.
 
 ![image](https://github.com/ScanMountGoat/ssbh_editor/assets/23301691/9e40c34f-f51e-4cec-845a-30c0dba65199)
 
