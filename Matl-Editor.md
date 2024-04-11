@@ -1,10 +1,14 @@
 The Matl Editor edits the data stored in .numatb files like model.numatb. The model.numatb contains materials that assign textures and control other visual parameters of a mesh. Additional .numatb files can also be edited like metamon_model.numatb, but these files can usually be left as is.
 
 ## Editing
-The numatb file is split into multiple material entries. Each entry is identified by its material label, which can be edited by clicking the "Rename" button. The material labels should match up with entries in the model.numdlb in the [Modl Editor](https://github.com/ScanMountGoat/ssbh_editor/wiki/Modl-Editor). The editor is broken down into different sections. For a brief description of what each parameter does, see [material parameters](https://github.com/ScanMountGoat/Smush-Material-Research/blob/master/Material%20Parameters.md).
+The numatb file is split into multiple material entries. The left panel selects a material to display its values in the right panel. Delete entries by right clicking the material and clicking "Delete". Add new entries by clicking Material > Add New Material. Reorder entries by dragging and dropping the handles to the new location in the list. 
+
+Each entry is identified by its material label, which can be edited in the right panel. The material labels should match up with entries in the model.numdlb in the [Modl Editor](https://github.com/ScanMountGoat/ssbh_editor/wiki/Modl-Editor). When editing material labels, make sure to save both the numatb and numdlb file. 
+
+The right panel edits the values for the selected material and is broken down into different sections. For a brief description of what each parameter does, see [material parameters](https://github.com/ScanMountGoat/Smush-Material-Research/blob/master/Material%20Parameters.md).
 
 ### Advanced Settings
-Checking advanced settings allows for deleting material entries and shows additional material information. The shader section displays additional information about the shader program such as what vertex attributes it expects and whether the shader enables alpha testing. Texture paths can be entered manually rather than selecting one of the loaded nutexb files or known default textures.
+Checking advanced settings allows for manually editing texture paths rather than selecting one of the loaded nutexb files or known default textures.
 
 ### Material Presets
 SSBH Editor ships with a number of preset materials. These materials can be applied to the current material by clicking Material > Apply Preset. This overrides all the current material's settings except the material label. Presets can be edited using the material preset editor or by editing the `presets.json` file manually in a text editor. Check the application log on startup for any formatting errors when manually editing the JSON file.
