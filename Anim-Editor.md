@@ -16,6 +16,6 @@ The Graph tab displays the track values stored in the animation buffers. The gra
 
 Select a track value on the left menu to display it in the graph on the right. The x-axis or horizontal axis represents the current frame and the y-axis or vertical axis represents the value. The graph view assumes linear interpolation between all track values, so values at each subsequent frame are connected by a straight line. Some track values like vectors or transforms are split into multiple lines. Hover over a point in the graph to see its corresponding frame and value. 
 
-The List tab displays the track values stored in the animation buffers in a table format. This mode currently doesn't support editing. Tracks are selected on the left panel similar to the Graph tab.
+The List tab displays the track values stored in the animation buffers in a table format. Any of the values for any frame can be edited, but new frame values cannot be added or deleted. Tracks are selected on the left panel similar to the Graph tab.
 
 ![image](https://user-images.githubusercontent.com/23301691/212765138-354e92d3-5723-434f-b5ac-b4c3edd5a272.png)
