@@ -18,4 +18,4 @@ Select a track value on the left menu to display it in the graph on the right. T
 
 The List tab displays the track values stored in the animation buffers in a table format. Any of the values for any frame can be edited, but new frame values cannot be added or deleted. Tracks are selected on the left panel similar to the Graph tab.
 
-![image](https://user-images.githubusercontent.com/23301691/212765138-354e92d3-5723-434f-b5ac-b4c3edd5a272.png)
+![image](https://github.com/ScanMountGoat/ssbh_editor/assets/23301691/600bd6f7-395c-4acc-80f1-1111fae79397)
