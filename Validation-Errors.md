@@ -18,7 +18,7 @@ The shader label for a material determines what mesh vertex attributes are requi
 See the Nutexb Errors for details.
 
 **"Texture {nutexb} for material {material_label} has dimensions {actual}, but {param} requires {expected}."**  
-Assigning a cube map to a 2D texture like Texture0 or a 2D texture to a cube map like Texture7 will not work. Fix the texture assignment for the effected material in the Matl Editor.
+Assigning a cube map to a 2D texture like Texture0 or a 2D texture to a cube map like Texture7 will not work. Fix the texture assignment for the affected material in the Matl Editor.
 
 **"Textures {textures} assigned for material {material_label} are missing."**  
 One or more texture files assigned to a material cannot be found in the folder or are not a valid default texture name. Make sure the texture names are spelled correctly in the Matl Editor. Include the nutexb files in the model folder when using SSBH Editor for best results.
