@@ -26,12 +26,20 @@ One or more texture files assigned to a material cannot be found in the folder o
 **"Mesh {mesh_name} has the RENORMAL material {material_label} but no corresponding entry in the model.adjb."**  
 See the Adj Errors for details.
 
-**"Samplers {samplers} for material {material_label} will clamp UV coordinates for mesh {mesh_name:?}. Use wrap mode Repeat if the texture should tile."**  
-Meshes with UVs outside the first quadrant might not render textures as intended if the wrap modes are set to ClampToEdge or ClampToBorder. This causes UV coordinate values to be clamped to 0.0 to 1.0. Use a wrap mode like Repeat to make the texture tile properly. Examples where tiling is required include translating half of the UVs by 1.0 to ensure proper bakes for mirrored UVs or stage meshes with repeating textures like bricks or grass. 
-
-## Mesh Errors (model.numshb)
 **"Material {material_label} is a RENORMAL material, but the model.adjb file is missing."**  
 A model.adjb file is required for RENORMAL materials to render properly. This can be fixed by removing the "RENORMAL_" prefix from the material label in the Matl Editor. Including a model.adjb file can reduce shading artifacts for models with extreme deformations but isn't beneficial for most models. 
+
+**"Samplers {samplers} for material {material_label} will clamp UV coordinates for mesh {mesh_name}. Use wrap mode Repeat if the texture should tile."**  
+Meshes with UVs outside the first quadrant might not render textures as intended if the wrap modes are set to ClampToEdge or ClampToBorder. This causes UV coordinate values to be clamped to 0.0 to 1.0. Use a wrap mode like Repeat to make the texture tile properly. Examples where tiling is required include translating half of the UVs by 1.0 to ensure proper bakes for mirrored UVs or stage meshes with repeating textures like bricks or grass. 
+
+**"Shader label {shader_label} for material {material_label} is not a valid shader label."**  
+Smash Ultimate has a fixed set of precompiled shaders. Shader labels should match one of the in game shader labels and have an appropriate render pass tag like "_opaque" or "_sort".
+
+**"Material {material_label} uses Source Color "SourceAlpha", but shader {shader_label} already premultiplies alpha.
+Use a Source Color of "One" or use a shader that does not premultiply alpha."**  
+Some shaders already apply the equivalent of "SourceAlpha" in the shader code itself. Switch the source color to "One" for the intended alpha blending effect.
+
+## Mesh Errors (model.numshb)
 
 ## Modl Errors (model.numdlb)
 **"Modl entry assigns to mesh {mesh} not found in the model.numshb. Ensure the name and subindex are correct."**  
