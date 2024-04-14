@@ -41,6 +41,12 @@ Smash Ultimate has a fixed set of precompiled shaders. Shader labels should matc
 Use a Source Color of "One" or use a shader that does not premultiply alpha."**  
 Some shaders already apply the equivalent of "SourceAlpha" in the shader code itself. Switch the source color to "One" for the intended alpha blending effect.
 
+**"The material label {material_label:?} is already used by another material. Material names should be unique."**  
+Material names should be unique for material assignments in the model.numdlb to work properly.
+
+**"Material {material_label} enables anisotropic filtering for {param_id} with filter mode Nearest. Set anisotropy to None or use only linear filter modes."**  
+Anisotropic filtering only works with linear filter modes for both min and mag filter. For achieving a pixelated look with non linear filters, simply set anisotropy to None in the Matl Editor for the appropriate sampler.
+
 ## Mesh Errors (model.numshb)
 **"Mesh {mesh_name} is missing attributes {missing_attributes} required by assigned material {material_label:?}."**  
 The mesh is missing some of the attributes required by the vertex shader used by its assigned material. SSBH Editor can add default values for missing attributes. Attributes can also be added in 3D modeling applications.
