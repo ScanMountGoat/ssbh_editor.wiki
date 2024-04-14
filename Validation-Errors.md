@@ -45,7 +45,7 @@ Some shaders already apply the equivalent of "SourceAlpha" in the shader code it
 Material names should be unique for material assignments in the model.numdlb to work properly.
 
 **"Material {material_label} enables anisotropic filtering for {param_id} with filter mode Nearest. Set anisotropy to None or use only linear filter modes."**  
-Anisotropic filtering only works with linear filter modes for both min and mag filter. For achieving a pixelated look with non linear filters, simply set anisotropy to None in the Matl Editor for the appropriate sampler.
+Anisotropic filtering only works with linear filter modes for both min and mag filter. For achieving a pixelated look with non linear filters, simply set anisotropy to None in the Matl Editor for the appropriate sampler. Setting the anisotropy to 1x is equivalent to None.
 
 ## Mesh Errors (model.numshb)
 **"Mesh {mesh_name} is missing attributes {missing_attributes} required by assigned material {material_label:?}."**  
