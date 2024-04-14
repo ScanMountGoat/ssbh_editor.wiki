@@ -42,6 +42,17 @@ Use a Source Color of "One" or use a shader that does not premultiply alpha."**
 Some shaders already apply the equivalent of "SourceAlpha" in the shader code itself. Switch the source color to "One" for the intended alpha blending effect.
 
 ## Mesh Errors (model.numshb)
+**"Mesh {mesh_name} is missing attributes {missing_attributes} required by assigned material {material_label:?}."**  
+The mesh is missing some of the attributes required by the vertex shader used by its assigned material. SSBH Editor can add default values for missing attributes. Attributes can also be added in 3D modeling applications.
+
+**"Mesh {mesh_name} repeats subindex {subindex}. Meshes with the same name must have unique subindices."**  
+Meshes with the same name need to have a unique subindex to allow other files to refer to the appropriate mesh. Subindices should be assigned automatically by applications or addons, so this error should be rare in practice. Subindices can be edited in the Mesh Editor.
+
+**"Vertex weights for mesh {mesh_name} are not normalized. Vertex weights should sum to 1.0."**
+The linear blend skinning calculated in game assumes that vertex skin weights sum to 1.0. This must be fixed in an external 3D modeling application.
+
+**"Mesh {mesh_name} has vertex weights with a weight of 0.0 that can be removed."**  
+Vertex weights with a weight of 0.0 will not cause any issues in game other than increasing the file size.
 
 ## Modl Errors (model.numdlb)
 **"Modl entry assigns to mesh {mesh} not found in the model.numshb. Ensure the name and subindex are correct."**  
