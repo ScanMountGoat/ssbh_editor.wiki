@@ -60,6 +60,9 @@ The linear blend skinning calculated in game assumes that vertex skin weights su
 **"Mesh {mesh_name} has vertex weights with a weight of 0.0 that can be removed."**  
 Vertex weights with a weight of 0.0 will not cause any issues in game other than increasing the file size.
 
+**"Mesh {mesh_name} has vertices with more than 4 weights and may not deform as expected in game."**  
+The renderer in game can only render at most 4 vertex weights or influences. Additional weights will be ignored. This must be fixed in an external 3D modeling application by removing additional influences and normalizing the weights.
+
 ## Modl Errors (model.numdlb)
 **"Modl entry assigns to mesh {mesh} not found in the model.numshb. Ensure the name and subindex are correct."**  
 The mesh can't be found in the model.numshb. This will cause the mesh to be invisible in game if it has no proper modl entry. This usually means the mesh object in the model.numshb was deleted. Fix the assignment by selecting the appropriate mesh in the Modl Editor or delete the modl entry if the mesh is no longer needed.
