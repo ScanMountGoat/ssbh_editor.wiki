@@ -1,9 +1,9 @@
 The Preferences window edits various application settings. Preferences are saved to disk everytime the application closes.
 
 ### File > Open Preferences Directory...
-SSBH Editor stores its configuration files and material presets in a dedicated directory in the user folder. All versions of SSBH Editor after 0.5.0 use the same shared location for application files. Downloading a new version of SSBH Editor will not change preferences or material presets. Preferences are saved when the application closes. Changes to material presets must be saved manually from the preset editor. All configuration settings are editable from within the application itself, so manually editing these files usually isn't necessary.
+Opens the application data folder. All versions of SSBH Editor after 0.5.0 store preferences, material presets, and other configuration files in a dedicated folder in the user folder. These files are shared by all versions of SSBH Editor.
 
-The exact location depends on the operating system. For Windows, this is typically `C:\Users\<username>\AppData\Local\ssbh_editor\data` where `<username>` is your user name. A quick way to find the directory on Windows is to type `%localappdata%` into the path in File Explorer, hit enter, and search for the ssbh_editor folder.
+Preferences are saved when the application closes. Changes to material presets must be saved manually from the preset editor. All configuration settings are editable from within the application itself, so manually editing these files usually isn't necessary.
 
 ### Dark Mode
 Toggles the color theme of the user interface. This does not impact the viewport background color.
