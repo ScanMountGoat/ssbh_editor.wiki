@@ -1,10 +1,7 @@
 The Mesh Editor edits the data stored in .numshb files like model.numshb. The model.numshb contains the model's vertices and faces as well as vertex skin weights and some rendering settings.
 
 ## Editing
-The mesh editor edits additional metadata attached to mesh objects. Editing the vertex geometry should be done in a modeling application like Blender. Right click a mesh object name and click "Delete" to delete the mesh object.
-
-### Advanced Settings
-Enabling advanced settings allows for renaming meshes and editing the subindex. The subindex differentiates mesh objects with the same name and should only be edited if multiple meshes with the same name share a subindex.
+The mesh editor edits additional metadata attached to mesh objects. Editing the vertex geometry should be done in a modeling application like Blender. Right click a mesh object name and click "Delete" to delete the mesh object. The subindex differentiates mesh objects with the same name and should only be edited if multiple meshes with the same name share a subindex.
 
 ### Sort Bias
 Changing the sort bias to a positive or negative value can sometimes resolve sorting issues with transparent meshes. 
