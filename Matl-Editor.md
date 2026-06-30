@@ -13,6 +13,11 @@ Checking advanced settings allows for manually editing texture paths rather than
 ### Material Presets
 SSBH Editor ships with a number of preset materials. These materials can be applied to the current material by clicking Material > Apply Preset. This overrides all the current material's settings except the material label. Presets can be edited using the material preset editor or by editing the `presets.json` file manually in a text editor. Check the application log on startup for any formatting errors when manually editing the JSON file.
 
+### Shader Finder
+Open the Shader Finder window by selecting a material in the Matl Editor and clicking Material > Find Shader. By default, the window will show all available precompiled shaders from the game. The checkboxes on the left panel filter the shader list for the desired textures, parameters, attributes, etc. Hover over the shader complexity color to see the estimated rendering cost relative to other shaders. Hover over a shader label to see what material properties it supports. 
+
+Select a shader and click apply to update the current material with the shader. This works similarly to applying a material preset, so existing values required by the new shader will be preserved. Parameters not required by the shader will be removed. Any missing values will use reasonable defaults.
+
 ### Copy Materials by Changing Shaders
 The shader label determines what material parameters and mesh attributes are required to render a material. Copy the shader label from the source material to the clipboard and paste it on the shader label of the target material. This will likely result in the current material parameters not matching up with the new shader. Click the buttons that pop up to add any missing parameters and remove parameters that aren't used by the shader. SSBH Editor will try to fill in reasonable defaults that won't drastically change the model's appearance for the new parameters. Added textures will typically need to be assigned after changing the shader.  
 ![image](https://user-images.githubusercontent.com/23301691/222969651-7836b0fd-548c-49bc-a1ae-1d7b7c1c0e9e.png)
