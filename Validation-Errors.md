@@ -67,8 +67,8 @@ The renderer in game can only render at most 4 vertex weights or influences. Add
 **"Modl entry assigns to mesh {mesh} not found in the model.numshb. Ensure the name and subindex are correct."**  
 The mesh can't be found in the model.numshb. This will cause the mesh to be invisible in game if it has no proper modl entry. This usually means the mesh object in the model.numshb was deleted. Fix the assignment by selecting the appropriate mesh in the Modl Editor or delete the modl entry if the mesh is no longer needed.
 
-**"Modl entry assigns a material {material_label} not found in the model.numatb."**  
-The material can't be found in the model.numatb. This will cause the mesh to be invisible in game. This can happen if the material was renamed or deleted. Fix the assignment by selecting an existing material in the Modl Editor or creating the missing material in the Matl Editor.
+**"Modl entry assigns a material {material_label} not found in {matl}."**  
+The material assigned in the model.numdlb can't be found in the specified matl like model.numatb or metamon_model.numatb. This will cause the mesh to be invisible in game. This can happen if the material was renamed or deleted. Fix the assignment by selecting an existing material in the Modl Editor or creating the missing material in the Matl Editor.
 
 ## Nutexb Errors
 **"Texture {nutexb} has format {format}, but {param} expects/does not expect an sRGB format.**  
