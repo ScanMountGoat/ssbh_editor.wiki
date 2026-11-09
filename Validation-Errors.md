@@ -5,8 +5,8 @@ Validation errors will appear as yellow ⚠️ icons. Hover over the icon to see
 Red error icons indicate that a file is corrupted or could not be read. These are hard errors and can only be fixed by exporting the files again from the original application. After correctly exporting the files, reload all files in the workspace using File > Reload Workspace.
 
 ## Adj Errors (model.adjb)
-**"Missing entry for mesh {mesh_name} with the RENORMAL material {material_label}."**  
-Meshes without adjb entries using a renormal material will have broken normals in game and appear faceted. Open the Adj Editor by clicking the model.adjb and click the button to add the missing entries. Alternatively, remove the "RENORMAL_" prefix from the material in the Matl Editor.
+**"Missing entry for mesh {mesh_name} with material {material_label} with RENORMAL shader {shader_label}."**  
+Meshes without adjb entries using a renormal shader will have broken normals in game and appear faceted. Open the Adj Editor by clicking the model.adjb and click the button to add the missing entries. Alternatively, use a shader that is not a RENORMAL shader for the material in the Matl Editor.
 
 ## Anim Errors (.nuanmb)
 
@@ -25,11 +25,11 @@ Assigning a cube map to a 2D texture like Texture0 or a 2D texture to a cube map
 **"Textures {textures} assigned for material {material_label} are missing."**  
 One or more texture files assigned to a material cannot be found in the folder or are not a valid default texture name. Make sure the texture names are spelled correctly in the Matl Editor. Include the nutexb files in the model folder when using SSBH Editor for best results.
 
-**"Mesh {mesh_name} has the RENORMAL material {material_label} but no corresponding entry in the model.adjb."**  
+**"Mesh {mesh_name} has the material {material_label} with RENORMAL shader {shader_label} but no corresponding entry in the model.adjb."**  
 See the Adj Errors for details.
 
-**"Material {material_label} is a RENORMAL material, but the model.adjb file is missing."**  
-A model.adjb file is required for RENORMAL materials to render properly. This can be fixed by removing the "RENORMAL_" prefix from the material label in the Matl Editor. Including a model.adjb file can reduce shading artifacts for models with extreme deformations but isn't beneficial for most models. 
+**"Material {material_label} has the RENORMAL shader {shader_label}, but the model.adjb file is missing."**  
+A model.adjb file is required for RENORMAL materials to render properly. This can be fixed by using a shader that is not a RENORMAL shader in the Matl Editor. Including a model.adjb file can reduce shading artifacts for models with extreme deformations but isn't beneficial for most models. 
 
 **"Samplers {samplers} for material {material_label} will clamp UV coordinates for mesh {mesh_name}. Use wrap mode Repeat if the texture should tile."**  
 Meshes with UVs outside the first quadrant might not render textures as intended if the wrap modes are set to ClampToEdge or ClampToBorder. This causes UV coordinate values to be clamped to 0.0 to 1.0. Use a wrap mode like Repeat to make the texture tile properly. Examples where tiling is required include translating half of the UVs by 1.0 to ensure proper bakes for mirrored UVs or stage meshes with repeating textures like bricks or grass. 
