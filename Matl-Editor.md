@@ -14,7 +14,11 @@ Checking advanced settings allows for manually editing texture paths rather than
 SSBH Editor ships with a number of preset materials. These materials can be applied to the current material by clicking Material > Apply Preset. This overrides all the current material's settings except the material label. Presets can be edited using the material preset editor or by editing the `presets.json` file manually in a text editor. Check the application log on startup for any formatting errors when manually editing the JSON file.
 
 ### Shader Finder
-Open the Shader Finder window by selecting a material in the Matl Editor and clicking Material > Find Shader. By default, the window will show all available precompiled shaders from the game. The checkboxes on the left panel filter the shader list for the desired textures, parameters, attributes, etc. Hover over the shader complexity color to see the estimated rendering cost relative to other shaders. Hover over a shader label to see what material properties it supports. 
+Open the Shader Finder window by selecting a material in the Matl Editor and clicking Material > Find Shader. By default, the window will show all available precompiled shaders from the game. 
+
+The toggle buttons on the left panel filter the shader list for the desired textures, parameters, attributes, etc. Checking "Yes" will only display shaders that have that value. Checking "No" will only display shaders that do not have that value. Unchecking both toggles will not filter the shaders by that value.
+
+The right panel shows the list of shaders that match the search filters. Hover over the shader complexity color to see the estimated rendering cost relative to other shaders. Hover over a shader label to see what material properties it supports. 
 
 Select a shader and click apply to update the current material with the shader. This works similarly to applying a material preset, so existing values required by the new shader will be preserved. Parameters not required by the shader will be removed. Any missing values will use reasonable defaults.
 
