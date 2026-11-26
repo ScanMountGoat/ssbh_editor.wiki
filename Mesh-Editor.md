@@ -24,5 +24,5 @@ The bone influences grid shows the bone influences assigned to the mesh object a
 ### Vertex Attributes
 The attribute names can be changed using the drop downs. If the mesh is missing attributes required by the assigned material, a button will appear prompting to add the missing attributes. After making any changes, save the numshb file using File > Save or File > Save As.
 
-![image](https://github.com/user-attachments/assets/65d58181-6e85-4a4c-9617-8d4084ad368a)
+<img alt="mesh editor with warnings" src="https://github.com/user-attachments/assets/80a7d6a7-1aed-4b9b-8655-4f86332b7cc1" />
 
